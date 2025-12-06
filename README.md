@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Awab Mostafa
+=====================================================================================================================================
 
-<!--
-**Awab-Mostafa/Awab-Mostafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+full-stack web developer
+------------------------
 
-Here are some ideas to get you started:
+I'm ِAwab Mostafa, a full-stack web developer. On the front end I work with HTML, CSS, Tailwind, React, and TypeScript to ship accessible, responsive interfaces. On the back end I build RESTful APIs with Node.js (Express/NestJS) and Firebase services where it makes sense. I design and optimize databases in MySQL, MSSQL, PostgreSQL and Supabase focusing on clear schemas and efficient queries. My goal is simple: deliver maintainable code, fast load times, and features that are easy to extend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Front-End: HTML, CSS, Tailwind, JavaScript, shadcn/ui, Vite, React and TypeScript
+
+Back-End: Node.js, Express, NestJS, .net, JavaScript and Firebase
+
+Databases: MySQL, MSSQL, PostgreSQL and Supabase
+
+* 🌍  I'm based in Egypt
+* ✉️  You can contact me at [awabmostafa111@gmail.com](mailto:awabmostafa111@gmail.com
